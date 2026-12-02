@@ -386,7 +386,7 @@ namespace ServerSideTweaks.Features.BossStones
                 }
 
                 if (string.Equals(zoneLocation.m_prefabName, locationName, StringComparison.Ordinal) ||
-                    (zoneLocation.m_prefab != null && string.Equals(zoneLocation.m_prefab.Name, locationName, StringComparison.Ordinal)))
+                    (zoneLocation.m_prefab != null && string.Equals(zoneLocation.m_prefab.name, locationName, StringComparison.Ordinal)))
                 {
                     count++;
                 }

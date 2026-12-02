@@ -185,7 +185,7 @@ namespace ServerSideTweaks.Features.BossStones
             }
 
             return zoneLocation.m_prefab != null &&
-                string.Equals(zoneLocation.m_prefab.Name, StartTempleLocationName, StringComparison.Ordinal);
+                string.Equals(zoneLocation.m_prefab.name, StartTempleLocationName, StringComparison.Ordinal);
         }
 
         private static bool IsEnabledOnServer()
