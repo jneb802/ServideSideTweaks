@@ -172,7 +172,7 @@ namespace ServerSideTweaks.Features.Locations
             foreach (KeyValuePair<Vector2s, ZoneSystem.LocationInstance> entry in zoneSystem.m_locationInstances)
             {
                 ZoneSystem.LocationInstance instance = entry.Value;
-                string iconName = instance.m_location.m_prefab.Name;
+                string iconName = instance.m_location.m_prefab.name;
                 if (!IsPlacedRevealableIcon(instance, iconName))
                 {
                     continue;
@@ -226,7 +226,7 @@ namespace ServerSideTweaks.Features.Locations
             foreach (KeyValuePair<Vector2s, ZoneSystem.LocationInstance> entry in zoneSystem.m_locationInstances)
             {
                 ZoneSystem.LocationInstance instance = entry.Value;
-                string iconName = instance.m_location.m_prefab.Name;
+                string iconName = instance.m_location.m_prefab.name;
 
                 if (instance.m_location.m_iconAlways)
                 {
